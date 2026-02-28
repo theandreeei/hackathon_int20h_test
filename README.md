@@ -1,4 +1,4 @@
-# BetterMe Tax Calculation System (NY)
+# Tax Calculation (NY) by "K" team
 
 Full-stack admin app for NY sales-tax calculation on drone deliveries.
 
@@ -129,5 +129,5 @@ Backend expects PostgreSQL with `DATABASE_URL` in asyncpg format, e.g.:
 
 ## Credits
 
-- [Andrei](https://t.me/wwenttyy) – full-stack
-- [Kostya](https://t.me/His_Majesty_Qin) – backend
+- [Andrei](https://t.me/wwenttyy) – full-stack & team lead of "K" team
+- [Kostya](https://t.me/His_Majesty_Qin) – backend of "K" team
